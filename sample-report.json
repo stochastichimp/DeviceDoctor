@@ -1,0 +1,30 @@
+{
+  "sessionId": "synthetic-example",
+  "schemaVersion": 1,
+  "appVersion": "0.1.0",
+  "model": "Example phone",
+  "android": "15",
+  "mode": "Charge level & state",
+  "startedAt": "2026-12-12T12:00:00Z",
+  "endedAt": "2026-12-12T12:00:00.120Z",
+  "exportedAt": "2026-12-12T12:01:00Z",
+  "plan": "BAT-01",
+  "coverage": "1/1 executed   •   1/1 applicable\n1 INFO",
+  "results": [
+    {
+      "testId": "BAT-01",
+      "name": "Charge level & state",
+      "algorithmVersion": "0.1.0",
+      "startedAt": "2026-12-12T12:00:00Z",
+      "endedAt": "2026-12-12T12:00:00.120Z",
+      "durationMs": 120,
+      "source": "BatteryManager / PowerManager",
+      "method": "measured",
+      "metrics": {"chargePercent": 43},
+      "status": "INFO",
+      "reasonCode": "READING",
+      "evidence": "43% • Discharging • Unplugged"
+    }
+  ],
+  "notice": "Functional checks only. Results depend on device capabilities, environment and user participation. Not a manufacturer certification or guarantee of component health."
+}
